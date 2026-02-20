@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM vs BOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Investigacion DOM vs BOM</h1>
+
+    <p>
+        En esta pagina se muestra un cuadro comparativo entre el DOM y el BOM,
+        ademas de una lista de ciudades generada dinamicamente con JavaScript.
+    </p>
+
+    <button id="btnMostrar">Mostrar Lista</button>
+
+    <h2>Cuadro comparativo DOM vs BOM</h2>
+
+    <table>
+        <tr>
+            <th>DOM</th>
+            <th>BOM</th>
+        </tr>
+
+        <tr>
+            <td>
+                Definicion<br>
+                El DOM representa la estructura del documento HTML como objetos.
+            </td>
+            <td>
+                <strong>Definicion</strong><br>
+                El BOM permite interactuar con el navegador.
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Que controla</strong><br>
+                Controla los elementos del documento.
+            </td>
+            <td>
+                <strong>Que controla</strong><br>
+                Controla el entorno del navegador.
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Objetos principales</strong><br>
+                document, element, node
+            </td>
+            <td>
+                <strong>Objetos principales</strong><br>
+                window, location, history
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Ejemplos de uso</strong><br>
+                document.getElementById()<br>
+                document.createElement()
+            </td>
+            <td>
+                <strong>Ejemplos de uso</strong><br>
+                window.alert()<br>
+                location.href
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <strong>Diferencias clave</strong><br>
+                Manipula el contenido del HTML.
+            </td>
+            <td>
+                <strong>Diferencias clave</strong><br>
+                Manipula la navegacion y ventanas.
+            </td>
+        </tr>
+    </table>
+
+    <h2>Lista de ciudades</h2>
+
+    <div id="listaCiudades"></div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+
+
+
+
